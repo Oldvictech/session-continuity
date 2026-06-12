@@ -1,0 +1,9 @@
+# Local Claude Code session config
+.claude/
+
+# Packaging artifact (canonical content lives in the skill folders)
+session-continuity-repo.zip
+
+# OS cruft
+.DS_Store
+Thumbs.db
